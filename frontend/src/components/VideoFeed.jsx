@@ -3,7 +3,7 @@ import VideoPlayer from './VideoPlayer';
 import VideoSidebar from './VideoSidebar';
 import VideoInfo from './VideoInfo';
 
-const VideoFeed = ({ videos, currentIndex, onVideoChange, videoRefs }) => {
+const VideoFeed = ({ videos, currentIndex, onVideoChange, videoRefs, onShowShop }) => {
   const [touchStart, setTouchStart] = useState(null);
   const [touchEnd, setTouchEnd] = useState(null);
 
