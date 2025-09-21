@@ -52,7 +52,15 @@ module.exports = {
   				'3': 'hsl(var(--chart-3))',
   				'4': 'hsl(var(--chart-4))',
   				'5': 'hsl(var(--chart-5))'
-  			}
+  			},
+        // TikTok specific colors
+        tiktok: {
+          red: '#FE2C55',
+          blue: '#25F4EE', 
+          black: '#000000',
+          'dark-gray': '#161823',
+          'light-gray': '#F1F1F2'
+        }
   		},
   		keyframes: {
   			'accordion-down': {
@@ -70,11 +78,21 @@ module.exports = {
   				to: {
   					height: '0'
   				}
-  			}
+  			},
+        marquee: {
+          '0%': { transform: 'translateX(100%)' },
+          '100%': { transform: 'translateX(-100%)' }
+        },
+        'spin-slow': {
+          '0%': { transform: 'rotate(0deg)' },
+          '100%': { transform: 'rotate(360deg)' }
+        }
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+        'marquee': 'marquee 15s linear infinite',
+        'spin-slow': 'spin-slow 3s linear infinite'
   		}
   	}
   },
