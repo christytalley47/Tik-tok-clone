@@ -31,6 +31,16 @@ const TikTokApp = () => {
   };
 
   const renderContent = () => {
+    // Handle special views first
+    if (currentView === 'shop' && selectedUser) {
+      return <UserShop user={selectedUser} onBack={handleBackToMain} />;
+    }
+    
+    if (currentView === 'tokenShop') {
+      return <TokenShop onBack={handleBackToMain} />;
+    }
+
+    // Handle main tab content
     switch (activeTab) {
       case 'home':
         return (
@@ -39,6 +49,7 @@ const TikTokApp = () => {
             currentIndex={currentVideoIndex}
             onVideoChange={handleVideoChange}
             videoRefs={videoRefs}
+            onShowShop={handleShowShop}
           />
         );
       case 'discover':
@@ -56,6 +67,7 @@ const TikTokApp = () => {
             currentIndex={currentVideoIndex}
             onVideoChange={handleVideoChange}
             videoRefs={videoRefs}
+            onShowShop={handleShowShop}
           />
         );
     }
