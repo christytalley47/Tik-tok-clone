@@ -66,7 +66,7 @@ const VideoFeed = ({ videos, currentIndex, onVideoChange, videoRefs, onShowShop 
       />
       
       {/* Video Sidebar - Right side interactions */}
-      <VideoSidebar video={currentVideo} />
+      <VideoSidebar video={currentVideo} onShowShop={onShowShop} />
       
       {/* Video Information - Bottom overlay */}
       <VideoInfo video={currentVideo} />
