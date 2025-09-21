@@ -1,5 +1,5 @@
 import React from 'react';
-import { Home, Search, Plus, MessageCircle, User } from 'lucide-react';
+import { Home, Search, Plus, MessageCircle, User, Coins } from 'lucide-react';
 
 const BottomNavigation = ({ activeTab, setActiveTab }) => {
   const navItems = [
