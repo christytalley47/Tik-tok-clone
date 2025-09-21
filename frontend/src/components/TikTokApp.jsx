@@ -80,8 +80,14 @@ const TikTokApp = () => {
         {renderContent()}
       </div>
       
-      {/* Bottom Navigation */}
-      <BottomNavigation activeTab={activeTab} setActiveTab={setActiveTab} />
+      {/* Bottom Navigation - Only show on main view */}
+      {currentView === 'main' && (
+        <BottomNavigation 
+          activeTab={activeTab} 
+          setActiveTab={setActiveTab}
+          onShowTokenShop={handleShowTokenShop}
+        />
+      )}
     </div>
   );
 };
