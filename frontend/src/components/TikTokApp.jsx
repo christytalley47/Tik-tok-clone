@@ -1,0 +1,59 @@
+import React, { useState, useRef } from 'react';
+import VideoFeed from './VideoFeed';
+import BottomNavigation from './BottomNavigation';
+import { mockVideos } from '../data/mockData';
+
+const TikTokApp = () => {
+  const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
+  const [activeTab, setActiveTab] = useState('home');
+  const videoRefs = useRef([]);
+
+  const handleVideoChange = (index) => {
+    setCurrentVideoIndex(index);
+  };
+
+  const renderContent = () => {
+    switch (activeTab) {
+      case 'home':
+        return (
+          <VideoFeed 
+            videos={mockVideos} 
+            currentIndex={currentVideoIndex}
+            onVideoChange={handleVideoChange}
+            videoRefs={videoRefs}
+          />
+        );
+      case 'discover':
+        return <div className="flex items-center justify-center h-full text-white">Discover Page</div>;
+      case 'upload':
+        return <div className="flex items-center justify-center h-full text-white">Upload Page</div>;
+      case 'inbox':
+        return <div className="flex items-center justify-center h-full text-white">Inbox Page</div>;
+      case 'profile':
+        return <div className="flex items-center justify-center h-full text-white">Profile Page</div>;
+      default:
+        return (
+          <VideoFeed 
+            videos={mockVideos} 
+            currentIndex={currentVideoIndex}
+            onVideoChange={handleVideoChange}
+            videoRefs={videoRefs}
+          />
+        );
+    }
+  };
+
+  return (
+    <div className="h-screen bg-black text-white overflow-hidden relative">
+      {/* Main Content */}
+      <div className="h-full pb-16">
+        {renderContent()}
+      </div>
+      
+      {/* Bottom Navigation */}
+      <BottomNavigation activeTab={activeTab} setActiveTab={setActiveTab} />
+    </div>
+  );
+};
+
+export default TikTokApp;
