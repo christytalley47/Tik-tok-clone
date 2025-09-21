@@ -8,10 +8,26 @@ import { mockVideos } from '../data/mockData';
 const TikTokApp = () => {
   const [currentVideoIndex, setCurrentVideoIndex] = useState(0);
   const [activeTab, setActiveTab] = useState('home');
+  const [currentView, setCurrentView] = useState('main'); // main, shop, tokenShop
+  const [selectedUser, setSelectedUser] = useState(null);
   const videoRefs = useRef([]);
 
   const handleVideoChange = (index) => {
     setCurrentVideoIndex(index);
+  };
+
+  const handleShowShop = (user) => {
+    setSelectedUser(user);
+    setCurrentView('shop');
+  };
+
+  const handleShowTokenShop = () => {
+    setCurrentView('tokenShop');
+  };
+
+  const handleBackToMain = () => {
+    setCurrentView('main');
+    setSelectedUser(null);
   };
 
   const renderContent = () => {
