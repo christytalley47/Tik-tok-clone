@@ -122,20 +122,71 @@ export const mockVideos = [
   }
 ];
 
-// Virtual Gifts Data
-export const mockGifts = [
-  { id: 1, name: 'Heart', emoji: '❤️', cost: 5, description: 'Show some love' },
-  { id: 2, name: 'Rose', emoji: '🌹', cost: 10, description: 'Beautiful rose' },
-  { id: 3, name: 'Crown', emoji: '👑', cost: 50, description: 'You are royalty!' },
-  { id: 4, name: 'Diamond', emoji: '💎', cost: 100, description: 'Precious gem' },
-  { id: 5, name: 'Rocket', emoji: '🚀', cost: 25, description: 'To the moon!' },
-  { id: 6, name: 'Fire', emoji: '🔥', cost: 15, description: 'This is lit!' },
-  { id: 7, name: 'Star', emoji: '⭐', cost: 20, description: 'You are a star' },
-  { id: 8, name: 'Trophy', emoji: '🏆', cost: 75, description: 'Champion!' },
-  { id: 9, name: 'Rainbow', emoji: '🌈', cost: 30, description: 'Colorful vibes' },
-  { id: 10, name: 'Lightning', emoji: '⚡', cost: 40, description: 'Electric energy' },
-  { id: 11, name: 'Unicorn', emoji: '🦄', cost: 200, description: 'Magical unicorn' },
-  { id: 12, name: 'Dragon', emoji: '🐉', cost: 500, description: 'Legendary dragon' }
+// Complete TikTok Virtual Gifts Catalog 2025
+export const mockGifts = {
+  // Low Tier (1-99 Coins)
+  basic: [
+    { id: 1, name: 'Rose', emoji: '🌹', cost: 1, description: 'Classic rose', tier: 'basic', animation: true },
+    { id: 2, name: 'Heart', emoji: '❤️', cost: 5, description: 'Show some love', tier: 'basic', animation: true },
+    { id: 3, name: 'Thumbs Up', emoji: '👍', cost: 5, description: 'Great job!', tier: 'basic', animation: false },
+    { id: 4, name: 'Clap', emoji: '👏', cost: 10, description: 'Amazing performance', tier: 'basic', animation: true },
+    { id: 5, name: 'Ice Cream', emoji: '🍦', cost: 15, description: 'Sweet treat', tier: 'basic', animation: false },
+    { id: 6, name: 'Kiss', emoji: '💋', cost: 20, description: 'Sending kisses', tier: 'basic', animation: true },
+    { id: 7, name: 'Perfume', emoji: '🌸', cost: 25, description: 'Lovely scent', tier: 'basic', animation: false },
+    { id: 8, name: 'Money Gun', emoji: '💸', cost: 30, description: 'Make it rain!', tier: 'basic', animation: true },
+    { id: 9, name: 'TikTok', emoji: '🎵', cost: 35, description: 'TikTok love', tier: 'basic', animation: true },
+    { id: 10, name: 'Football', emoji: '⚽', cost: 40, description: 'Sports fan', tier: 'basic', animation: false },
+    { id: 11, name: 'Cake', emoji: '🎂', cost: 45, description: 'Celebration time', tier: 'basic', animation: true },
+    { id: 12, name: 'Guitar', emoji: '🎸', cost: 50, description: 'Music lover', tier: 'basic', animation: false },
+  ],
+
+  // Mid Tier (100-999 Coins)
+  premium: [
+    { id: 13, name: 'Panda', emoji: '🐼', cost: 500, description: 'Cute panda friend', tier: 'premium', animation: true },
+    { id: 14, name: 'Rocket', emoji: '🚀', cost: 450, description: 'To the moon!', tier: 'premium', animation: true },
+    { id: 15, name: 'Sports Car', emoji: '🏎️', cost: 600, description: 'Fast and furious', tier: 'premium', animation: true },
+    { id: 16, name: 'Crown', emoji: '👑', cost: 700, description: 'You are royalty!', tier: 'premium', animation: true },
+    { id: 17, name: 'Diamond Ring', emoji: '💍', cost: 800, description: 'Precious gem', tier: 'premium', animation: true },
+    { id: 18, name: 'Fireworks', emoji: '🎆', cost: 900, description: 'Spectacular show', tier: 'premium', animation: true },
+  ],
+
+  // High Tier (1000-9999 Coins)
+  luxury: [
+    { id: 19, name: 'Galaxy', emoji: '🌌', cost: 1000, description: 'Cosmic beauty', tier: 'luxury', animation: true },
+    { id: 20, name: 'Peacock', emoji: '🦚', cost: 15000, description: 'Majestic bird', tier: 'luxury', animation: true },
+    { id: 21, name: 'Castle', emoji: '🏰', cost: 15000, description: 'Royal fortress', tier: 'luxury', animation: true },
+    { id: 22, name: 'Pirate Ship', emoji: '⛵', cost: 15000, description: 'Sail the seas', tier: 'luxury', animation: true },
+    { id: 23, name: 'Diamond Flight', emoji: '✈️💎', cost: 18000, description: 'Luxury travel', tier: 'luxury', animation: true },
+    { id: 24, name: 'Party Boat', emoji: '🛥️', cost: 19999, description: 'Party on water', tier: 'luxury', animation: true },
+    { id: 25, name: 'Phoenix', emoji: '🔥🦅', cost: 25999, description: 'Rise from ashes', tier: 'luxury', animation: true },
+    { id: 26, name: 'Griffin', emoji: '🦅', cost: 25999, description: 'Mythical creature', tier: 'luxury', animation: true },
+    { id: 27, name: 'Dragon Flame', emoji: '🐉', cost: 26999, description: 'Dragon power', tier: 'luxury', animation: true },
+  ],
+
+  // Ultra Tier (10000+ Coins)
+  ultimate: [
+    { id: 28, name: 'Lion', emoji: '🦁', cost: 29999, description: 'King of jungle', tier: 'ultimate', animation: true },
+    { id: 29, name: 'Golden Sports Car', emoji: '🏎️✨', cost: 30000, description: 'Ultimate luxury', tier: 'ultimate', animation: true },
+    { id: 30, name: 'Zeus', emoji: '⚡👑', cost: 34000, description: 'God of thunder', tier: 'ultimate', animation: true },
+    { id: 31, name: 'TikTok Stars', emoji: '⭐🎵', cost: 39999, description: 'Stardom achieved', tier: 'ultimate', animation: true },
+    { id: 32, name: 'TikTok Universe', emoji: '🌌🎵', cost: 44999, description: 'Universal fame', tier: 'ultimate', animation: true },
+  ]
+};
+
+// Predefined Token Packages + Custom Options
+export const predefinedPackages = [
+  { id: 'starter', coins: 100, price: 0.99, bonus: 0, popular: false, badge: 'Starter' },
+  { id: 'basic', coins: 500, price: 4.99, bonus: 50, popular: false, badge: null },
+  { id: 'popular', coins: 1200, price: 9.99, bonus: 200, popular: true, badge: 'Most Popular' },
+  { id: 'premium', coins: 2500, price: 19.99, bonus: 500, popular: false, badge: null },
+  { id: 'deluxe', coins: 6500, price: 49.99, bonus: 1500, popular: false, badge: 'Best Value' },
+  { id: 'ultimate', coins: 13000, price: 99.99, bonus: 3500, popular: false, badge: null },
+  { id: 'mega', coins: 25000, price: 199.99, bonus: 8000, popular: false, badge: 'Mega Deal' },
+  { id: 'super', coins: 50000, price: 399.99, bonus: 20000, popular: false, badge: 'Super Pack' },
+  { id: 'legend', coins: 100000, price: 749.99, bonus: 50000, popular: false, badge: 'Legend' },
+  { id: 'god', coins: 250000, price: 1499.99, bonus: 150000, popular: false, badge: 'God Tier' },
+  { id: 'universe', coins: 500000, price: 2999.99, bonus: 400000, popular: false, badge: 'Universe' },
+  { id: 'infinity', coins: 1000000, price: 4999.99, bonus: 1000000, popular: false, badge: 'Infinity' },
 ];
 
 // Shop Items Data
