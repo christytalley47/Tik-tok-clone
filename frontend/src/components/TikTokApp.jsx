@@ -1,6 +1,8 @@
 import React, { useState, useRef } from 'react';
 import VideoFeed from './VideoFeed';
 import BottomNavigation from './BottomNavigation';
+import UserShop from './UserShop';
+import TokenShop from './TokenShop';
 import { mockVideos } from '../data/mockData';
 
 const TikTokApp = () => {
