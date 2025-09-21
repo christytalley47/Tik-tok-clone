@@ -13,6 +13,14 @@ const BottomNavigation = ({ activeTab, setActiveTab, onShowTokenShop }) => {
   return (
     <div className="absolute bottom-0 left-0 right-0 bg-black border-t border-gray-800 px-4 py-2">
       <div className="flex justify-around items-center">
+        {/* Coins Button - Left side */}
+        <button
+          onClick={onShowTokenShop}
+          className="flex items-center space-x-1 bg-yellow-500 px-3 py-1 rounded-full hover:bg-yellow-600 transition-colors"
+        >
+          <Coins className="w-4 h-4 text-black" />
+          <span className="text-black text-xs font-semibold">2.5K</span>
+        </button>
         {navItems.map((item) => {
           const Icon = item.icon;
           const isActive = activeTab === item.id;
