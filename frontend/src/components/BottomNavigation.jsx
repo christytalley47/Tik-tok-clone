@@ -1,7 +1,7 @@
 import React from 'react';
 import { Home, Search, Plus, MessageCircle, User, Coins } from 'lucide-react';
 
-const BottomNavigation = ({ activeTab, setActiveTab }) => {
+const BottomNavigation = ({ activeTab, setActiveTab, onShowTokenShop }) => {
   const navItems = [
     { id: 'home', icon: Home, label: 'Home' },
     { id: 'discover', icon: Search, label: 'Discover' },
